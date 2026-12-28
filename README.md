@@ -40,5 +40,5 @@ Windows memory cleaner with GUI and CLI modes. Frees up RAM, cleans working sets
 
 ## Links
 
-- **GitHub:** [BlueshiftML](https://github.com/BlueshiftML)
+- **GitHub:** [TheBlueshiftHQ](https://github.com/TheBlueshiftHQ)
 - **Discord:** [Blueshift](https://discord.com/users/1380654351814758450)
