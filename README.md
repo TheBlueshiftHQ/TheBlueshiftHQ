@@ -27,14 +27,19 @@ I regularly use large language models as part of my workflow — for research, d
 ## Selected Projects
 
 **[WSetTrim](https://github.com/TheBlueshiftHQ/WSetTrim)**  
-Windows memory cleaner with GUI and CLI modes. Frees up RAM, cleans working sets, and optimizes system memory usage.  
+Windows memory utility for trimming working sets. GUI and CLI modes, real-time status, multi-language interface.  
 *Stack: C++20, WinAPI*
+
+**[ThresholdMonitor](https://github.com/TheBlueshiftHQ/ThresholdMonitor)**  
+Compact terminal system monitor with threshold coloring and top processes.  
+*Stack: Python, psutil*
 
 ---
 
 ## Currently
 
 - Building **WSetTrim** — a Windows working-set trimmer (C++20, WinAPI).
+- Building **ThresholdMonitor** — a terminal system monitor with threshold alerts (Python).
 - Contributing to **Agora** — an Android BYOK LLM client.
 - Exploring system-level automation and memory management.
 
