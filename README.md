@@ -26,7 +26,7 @@ I regularly use large language models as part of my workflow — for research, d
 
 ## Selected Projects
 
-**[RAM-Reclaimer](https://github.com/BlueshiftML/RAM-Reclaimer)**  
+**[WSetTrim](https://github.com/BlueshiftML/WSetTrim)**  
 Windows memory cleaner with GUI and CLI modes. Frees up RAM, cleans working sets, and optimizes system memory usage.  
 *Stack: C++20, WinAPI*
 
