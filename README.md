@@ -32,6 +32,14 @@ Windows memory cleaner with GUI and CLI modes. Frees up RAM, cleans working sets
 
 ---
 
+## Currently
+
+- Building **WSetTrim** — a Windows working-set trimmer (C++20, WinAPI).
+- Contributing to **Agora** — an Android BYOK LLM client.
+- Exploring system-level automation and memory management.
+
+---
+
 ## Activity
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=BlueshiftML&bg_color=0d1117&color=8b949e&line=6e7681&point=8b949e&area=true&area_color=161b22&hide_border=true&radius=8)](https://github.com/BlueshiftML)
