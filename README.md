@@ -26,7 +26,7 @@ I regularly use large language models as part of my workflow — for research, d
 
 ## Selected Projects
 
-**[WSetTrim](https://github.com/BlueshiftML/WSetTrim)**  
+**[WSetTrim](https://github.com/TheBlueshiftHQ/WSetTrim)**  
 Windows memory cleaner with GUI and CLI modes. Frees up RAM, cleans working sets, and optimizes system memory usage.  
 *Stack: C++20, WinAPI*
 
@@ -42,7 +42,7 @@ Windows memory cleaner with GUI and CLI modes. Frees up RAM, cleans working sets
 
 ## Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=BlueshiftML&bg_color=0d1117&color=8b949e&line=6e7681&point=8b949e&area=true&area_color=161b22&hide_border=true&radius=8)](https://github.com/BlueshiftML)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=TheBlueshiftHQ&bg_color=0d1117&color=8b949e&line=6e7681&point=8b949e&area=true&area_color=161b22&hide_border=true&radius=8)](https://github.com/BlueshiftML)
 
 ---
 
